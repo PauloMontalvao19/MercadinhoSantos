@@ -1,0 +1,49 @@
+body{background-color: midnightblue;
+    color: white;
+
+}
+
+h1{font-family: Arial, Helvetica, sans-serif;
+    font-size: 50px;
+
+}
+
+p{font-family: Arial, Helvetica, sans-serif;
+font-size: 30px;
+color: darkred;
+
+}
+
+fieldset{box-shadow: cadetblue;
+text-align: center;
+border-radius: 35px;
+padding: 8px;
+border-color: white;
+background-color: darkred;
+
+}
+
+h2{font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+
+}
+input{border-color: white;
+    border-radius: 30px;
+    background-color: whitesmoke;
+    color: black;
+    padding: 8px;
+
+}
+
+label{font-family: Arial, Helvetica, sans-serif;
+
+}
+
+button{font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+
+}
+
+
+
+
